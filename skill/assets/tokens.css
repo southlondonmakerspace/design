@@ -1,0 +1,137 @@
+@font-face {
+  font-family: 'Source Sans 3';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(fonts/source-sans-3-latin-ext-400-normal.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Source Sans 3';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(fonts/source-sans-3-latin-400-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: 'Source Sans 3';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src: url(fonts/source-sans-3-latin-ext-600-normal.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Source Sans 3';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src: url(fonts/source-sans-3-latin-600-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: 'Source Sans 3';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 900;
+  src: url(fonts/source-sans-3-latin-ext-900-normal.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Source Sans 3';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 900;
+  src: url(fonts/source-sans-3-latin-900-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+:root {
+  --red: #FE0002;
+  --deep-red: #DD0000;
+  --glow-red: #FF6B61;
+  --blush: #FFD9D9;
+  --white: #FFFFFF;
+  --plaster: #F4F4F4;
+  --chalk: #EBE7E1;
+  --steel: #949494;
+  --putty: #A8A39B;
+  --grit: #7C776F;
+  --slate: #5F5B55;
+  --bench: #24221F;
+  --soot: #171614;
+  --black: #000000;
+  --yellow: #FFCC00;
+  --brass: #8A5A00;
+  --blueprint: #0B4FD6;
+  --sky: #8AB4FF;
+  --mat: #2C8651;
+  --mint: #4FD09A;
+  --ply: #E2BE8D;
+  --walnut: #7A5326;
+  --radius: 3px;
+  --font: 'Source Sans 3', Arial, sans-serif;
+}
+
+:root,
+[data-theme='light'] {
+  color-scheme: light;
+  --surface: var(--white);
+  --surface-raised: var(--plaster);
+  --text: var(--soot);
+  --text-muted: var(--slate);
+  --link: var(--deep-red);
+  --action-fill: var(--deep-red);
+  --action-text: var(--white);
+  --border: var(--steel);
+  --brand: var(--red);
+  --success: var(--mat);
+  --info: var(--blueprint);
+  --warning: var(--brass);
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+  --surface: var(--soot);
+  --surface-raised: var(--bench);
+  --text: var(--chalk);
+  --text-muted: var(--putty);
+  --link: var(--glow-red);
+  --action-fill: var(--deep-red);
+  --action-text: var(--white);
+  --border: var(--grit);
+  --brand: var(--red);
+  --success: var(--mint);
+  --info: var(--sky);
+  --warning: var(--yellow);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    color-scheme: dark;
+    --surface: var(--soot);
+    --surface-raised: var(--bench);
+    --text: var(--chalk);
+    --text-muted: var(--putty);
+    --link: var(--glow-red);
+    --action-fill: var(--deep-red);
+    --action-text: var(--white);
+    --border: var(--grit);
+    --brand: var(--red);
+    --success: var(--mint);
+    --info: var(--sky);
+    --warning: var(--yellow);
+  }
+}
+
+:focus-visible {
+  outline: 3px solid var(--soot);
+  outline-offset: 0;
+  box-shadow: 0 0 0 6px var(--white);
+}
